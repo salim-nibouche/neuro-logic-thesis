@@ -1,0 +1,53 @@
+name: neuro
+channels:
+  - bokeh
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.2
+  - xorg-libx11
+  - xorg-libxcomposite
+  - xorg-libxcursor
+  - xorg-libxdamage
+  - xorg-libxext
+  - xorg-libxfixes
+  - xorg-libxi
+  - xorg-libxinerama
+  - xorg-libxrandr
+  - ipykernel==6.29.5
+  - ipython==8.26.0
+  - ipywidgets==8.1.5
+  - jupyterlab==4.2.5
+  - asteval==1.0.2
+  - diskcache==5.6.3
+  - fastparquet==2024.5.0
+  - graph-tool==2.71
+  - numpy==1.26.4
+  - openpyxl==3.1.5
+  - pandas==2.2.2
+  - tqdm==4.66.5
+  - hyperopt==0.2.7
+  - networkit==11.0
+  - nltk==3.9.1
+  - rdflib==7.0.0
+  - scikit-learn==1.9.0
+  - spacy==3.8.14
+  - spacy-model-en_core_web_md
+  - unidecode==1.4.0
+  - fasttext==0.9.2
+  - hdbscan==0.8.38.post1
+  - langdetect==1.0.9
+  - python-levenshtein==0.25.1
+  - python-snappy==0.7.2
+  - sentencepiece==0.2.0
+  - bokeh==3.5.2
+  - jupyter_bokeh==4.0.5
+  - wn==0.9.5
+  - pip
+  - pip:
+      - googletrans==3.0.0
+      - tensorflow-cpu==2.17.0
+      - keras==3.5.0
+      - scikit-network==0.33.0
+      - regex-spm==1.0.0
+prefix: /home/nibouches/miniconda3/envs/neuro

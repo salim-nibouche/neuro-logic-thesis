@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "neuro-logic-thesis"
+authors:
+  - family-names: "Nibouche"
+    given-names: "Salim"
+    orcid: "https://orcid.org/0009-0000-4845-1618"
+    doi: 10.5281/zenodo.23878081
+    url: "https://github.com/salim-nibouche/neuro-logic-thesis"
+    license: MIT
