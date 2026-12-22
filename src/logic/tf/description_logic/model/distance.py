@@ -147,7 +147,7 @@ class DistanceCombine(DistanceBase):
     activations: tuple[Union[None, ACTIVATION(autoinit=True)], ...] = inspect._void
     alpha: Union[None, pd.Series, TENSOR | FLOATING | SEQUENCE, WEIGHT(**_alpha_default)] = None
     beta: Union[None, pd.Series, TENSOR | FLOATING | SEQUENCE, WEIGHT(**_beta_default)] = None
-    gamma: Union[None, pd.Series, WEIGHT(**_alpha_default), TENSOR | FLOATING | SEQUENCE] = None
+    gamma: Union[None, pd.Series, TENSOR | FLOATING | SEQUENCE, WEIGHT(**_alpha_default)] = None
     bias: Union[None, DISTANCE(autoinit=True)] = None
     aggregation: frozenset(('sum', 'min', 'max')) = 'sum'
     def build(self, /, input_shape=None):
